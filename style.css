@@ -1,0 +1,25 @@
+h1{        /*element selector*/
+    color:green
+}
+
+.one{                   /*used when an element needs different color it uses . method */
+                        
+
+    color:blueviolet   /*can be repeated*/  
+}
+.two{
+    color:brown
+
+}
+
+#one{     /* used for one unique element & cannot be repeated it uses # method */
+    color:aquamarine
+}
+#two{
+    color:lightgreen
+}
+
+*{
+    color:fuchsia
+}
+
